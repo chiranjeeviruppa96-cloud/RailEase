@@ -1,0 +1,20 @@
+# Java compiled files
+*.class
+bin/
+
+# SQLite database files (local data)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
