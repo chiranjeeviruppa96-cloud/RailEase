@@ -75,6 +75,19 @@ Running the Application
 
 Build and execution instructions will be maintained here alongside the verified project configuration.
 
+
+## Application Screenshots
+
+![Dashboard](screenshots/dashboard.png)
+
+![Train Management](screenshots/manage_trains.png)
+
+![Route Management](screenshots/manage_routes.png)
+
+![Station Management](screenshots/manage_stations.png)
+
+![Coach Management](screenshots/manage_coaches.png)
+
 Project Information
 
 - Course: CS1207 – Object Oriented Programming Lab
